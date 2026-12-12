@@ -63,7 +63,7 @@ function App() {
 
     const lista: Agendamento[] = (data ?? []).map((item) => ({
       id: item.id,
-      cliente: item.clients?.name ?? 'Cliente',
+     cliente: item.clients?.[0]?.name ?? 'Cliente',
       servico: item.service_name ?? '',
       horario: item.start_time?.slice(0, 5) ?? '',
       status: item.status as Status,
