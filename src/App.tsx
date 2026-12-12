@@ -273,7 +273,7 @@ type AgendaProps = {
   filtro: string
   setFiltro: (valor: string) => void
   agendamentosFiltrados: Agendamento[]
-  mudarStatus: (id: number, status: Status) => void
+ mudarStatus: (id: string, status: Status) => void
 }
 
 function Agenda({
